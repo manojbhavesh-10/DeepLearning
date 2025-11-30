@@ -9,7 +9,7 @@ import streamlit as st
 word_index = imdb.get_word_index()
 reverse_word_index = { value: key for key, value in word_index.items()}
 
-model = load_model('AIModel.h5')
+model = load_model('SimpleRNN/AIModel.h5')
 
 # utility function
 # step2 - helper function
